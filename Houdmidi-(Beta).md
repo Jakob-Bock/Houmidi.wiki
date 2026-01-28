@@ -6,7 +6,7 @@ Thank you a lot for helping to test this toolkit!
 
 **1. Install the tool files**
 
-Drag and drop the contents of the `tools` folder into your Houdini profile directory:
+Drag and drop the contents of the `tools` and `otls` folder into your Houdini profile directory:
 
 - `otls/` → `Documents\houdiniXX.X\otls`
 - `tools/` → `Documents\houdiniXX.X\tools`
