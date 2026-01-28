@@ -68,38 +68,38 @@ Covers:
 
 ![GIF 28 01 2026 17-38-57](https://github.com/user-attachments/assets/9030835c-e013-475d-b23e-ac27af2ed5ea)
 
-Core Nodes
-MIDI Out
+#### Core Nodes
+##### MIDI Out
 Real-time MIDI output with MPE support. Send note, CC, and pitch bend data to external devices or DAWs via virtual MIDI ports.
-MIDI File Import
+##### MIDI File Import
 Load standard MIDI files (.mid) into Houdini as point clouds. Each note becomes a point with timing, pitch, velocity, and channel attributes.
-MIDI File Export
+##### MIDI File Export
 Write MIDI files from point data. Convert procedural animation, particle systems, or any point-based data into playable MIDI sequences.
-MIDI Record
+##### MIDI Live Input
 Capture real-time MIDI input from controllers or other software. Records notes and CC data with precise timing information.
 
-Troubleshooting
-No MIDI ports available
-Problem: MIDI Out node shows no available ports.
-Solution:
+### Troubleshooting
 
-Install a virtual MIDI loopback device (see Installation section)
-Create at least one virtual port
-Restart Houdini after creating ports
+**No MIDI ports available**
+	Problem: MIDI Out node shows no available ports.
+	Solution: Install a virtual MIDI loopback device (see Installation section) Create at least one virtual port Restart Houdini after creating ports
 
-Wrong port selected
-Problem: No sound/data in DAW, but port appears in list.
-Solution:
+**Wrong port selected**
+	Problem: No sound/data in DAW, but port appears in list.
+	Solution: Verify your DAW is listening to the same virtual port
+	Check port direction (HouMIDI outputs TO the port, DAW inputs FROM it)
+	Some DAWs require you to enable the port in preferences
 
-Verify your DAW is listening to the same virtual port
-Check port direction (HouMIDI outputs TO the port, DAW inputs FROM it)
-Some DAWs require you to enable the port in preferences
+**MIDI device blocked / in use**
+	Problem: "Device already in use" error or port unavailable.
+	Solution: Close other applications using the MIDI port
+	On Windows: Check if another Houdini session is running
+	Restart the virtual MIDI driver (loopMIDI, etc.)
+	Restart Houdini
+	
 
-MIDI device blocked / in use
-Problem: "Device already in use" error or port unavailable.
-Solution:
 
-Close other applications using the MIDI port
-On Windows: Check if another Houdini session is running
-Restart the virtual MIDI driver (loopMIDI, etc.)
-Restart Houdini
+## Still having issues?
+
+Write me a message on discord: vanity_ibex
+Or an Email at: [mail@vanity-ibex.xyz](mailto:mail@vanity-ibex.xyz)
