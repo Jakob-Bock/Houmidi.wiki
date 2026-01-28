@@ -96,6 +96,8 @@ Capture real-time MIDI input from controllers or other software. Records notes a
 	On Windows: Check if another Houdini session is running
 	Restart the virtual MIDI driver (loopMIDI, etc.)
 	Restart Houdini
+
+Sites like https://hardwaretester.com/midi can be handy to read out exact midi values
 	
 
 
