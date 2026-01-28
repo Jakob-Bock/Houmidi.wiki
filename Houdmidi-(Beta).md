@@ -1,7 +1,7 @@
 Welcome to the Houmidi wiki!
 
+Thank you a lot for helping to test this toolkit!
 
-Thank you for helping to test this toolkit!
 ## Installation
 
 **1. Install the tool files**
@@ -9,7 +9,7 @@ Thank you for helping to test this toolkit!
 Drag and drop the contents of the `tools` folder into your Houdini profile directory:
 
 - `otls/` → HDAs
-- `shelf/` → Shelf tools
+- `tools/` → Shelf tools
 
 **2. Install Python dependencies**
 
@@ -102,4 +102,5 @@ Capture real-time MIDI input from controllers or other software. Records notes a
 ## Still having issues?
 
 Write me a message on discord: vanity_ibex
+
 Or an Email at: [mail@vanity-ibex.xyz](mailto:mail@vanity-ibex.xyz)
