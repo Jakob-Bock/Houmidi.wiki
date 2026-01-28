@@ -13,11 +13,11 @@ Drag and drop the contents of the `tools` and `otls` folder into your Houdini pr
 
 **2. Install Python dependencies**
 
-HouMIDI requires the `mido` Python library. An install script to handle this automatically is provided.
+HouMIDI requires the `mido` Python library which will be handled through an install script found in the Houmidi Shelf
 
 1. Open Houdini
-2. Add the "HouMIDI" shelf
-3. Click the "Install HouMIDI Packages" button
+2. Add the "HouMidi" shelf
+3. Click the "Install HouMidi Packages" button
 4. Wait for the installation to complete
 5. **Restart Houdini**
 
