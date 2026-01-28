@@ -8,8 +8,8 @@ Thank you a lot for helping to test this toolkit!
 
 Drag and drop the contents of the `tools` folder into your Houdini profile directory:
 
-- `otls/` → HDAs
-- `tools/` → Shelf tools
+- `otls/` → `Documents\houdiniXX.X\otls`
+- `tools/` → `Documents\houdiniXX.X\tools`
 
 **2. Install Python dependencies**
 
