@@ -52,11 +52,11 @@ Create at least one virtual MIDI port before using HouMIDI nodes.
 HouMIDI uses Houdini's point attributes to represent MIDI data. Each point can store note information, allowing SOPs tools to generate and process MIDI just like geometry. 
 
 #### Main attributes
-i@note - MIDI note number (0-127, Middle C = 60) [reference](https://audiodev.blog/midi-note-chart/)
-i@trigger - Note-on when > 0
-f@velocity - Note intensity (0.0-1.0)
-i@noteLength - Duration in frames (when not in hold mode)
-i@id - Unique identifier for tracking notes across frames
+* i@note - MIDI note number (0-127, Middle C = 60) [reference](https://audiodev.blog/midi-note-chart/)
+* i@trigger - Note-on when > 0
+* f@velocity - Note intensity (0.0-1.0)
+* i@noteLength - Duration in frames (when not in hold mode)
+* i@id - Unique identifier for tracking notes across frames
 
 
 ### Example File
