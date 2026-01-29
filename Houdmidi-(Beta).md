@@ -1,6 +1,7 @@
 Welcome to the Houmidi wiki!
 
 Thank you a lot for helping to test this toolkit!
+Let me know if you run into any Errors, have suggestions or wishes.
 
 ## Installation
 
