@@ -42,7 +42,8 @@ HouMIDI nodes send MIDI data to external applications (DAWs, synths, etc). You n
 **Recommended options:**
 
 - **Windows**: [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html) (free, reliable)
-- **macOS/Linux/Windows**: [Hairless MIDI](https://projectgus.github.io/hairless-midiserial/)
+- **Linux/Windows**: [Hairless MIDI](https://projectgus.github.io/hairless-midiserial/)
+- **mac** [already has drivers for this built in](https://support.apple.com/en-gb/guide/audio-midi-setup/ams1013/mac)
 - **Ableton users**: [Built-in virtual ports](https://help.ableton.com/hc/en-us/articles/209774225-Setting-up-a-virtual-MIDI-bus) (already included)
 
 Create at least one virtual MIDI port before using HouMIDI nodes.
