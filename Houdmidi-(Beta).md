@@ -69,7 +69,7 @@ Open `HouMIDI_examples.hip` to explore:
 
 ### Video Tutorial
 Watch the walkthrough (Warning I'm not good at making videos quite yet):
-[[Video embed/link]](https://youtu.be/sCmZi2EhPZU)
+[[Video link]](https://youtu.be/sCmZi2EhPZU)
 
 Covers:
 - Basic MIDI output setup
