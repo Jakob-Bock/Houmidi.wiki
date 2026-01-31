@@ -68,8 +68,8 @@ Open `HouMIDI_examples.hip` to explore:
 - **Example setups** - Working demonstrations
 
 ### Video Tutorial
-Watch the walkthrough (X minutes):
-[Video embed/link]
+Watch the walkthrough (Warning I'm not good at making videos quite yet):
+[[Video embed/link]](https://youtu.be/sCmZi2EhPZU)
 
 Covers:
 - Basic MIDI output setup
